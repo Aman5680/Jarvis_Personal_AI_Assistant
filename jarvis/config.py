@@ -18,6 +18,12 @@ APP_NAME: str = "JARVIS"
 APP_VERSION: str = "0.1.0"
 
 # ---------------------------------------------------------------------------
+# AI provider settings
+# ---------------------------------------------------------------------------
+OLLAMA_BASE_URL: str = "http://localhost:11434"
+OLLAMA_DEFAULT_MODEL: str = "gemma3:4b"
+
+# ---------------------------------------------------------------------------
 # Paths  (anchored to this file, NOT cwd)
 # ---------------------------------------------------------------------------
 # jarvis/ package root  →  d:\...\Jarvis_Personal_AI_Assistant\jarvis

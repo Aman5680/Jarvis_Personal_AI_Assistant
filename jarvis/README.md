@@ -41,15 +41,22 @@ py -3.12 -m venv .venv
 # 3. Install dependencies
 pip install -r jarvis/requirements.txt
 
-# 4. Run
+# 4. (Step 1+) Start Ollama and pull the default model
+ollama serve                    # in a separate terminal
+ollama pull gemma3:4b
+
+# 5. Run the app
 python jarvis/main.py
+
+# 6. Run the Ollama provider test (no pytest needed)
+.venv\Scripts\python.exe jarvis\tests\test_ollama.py
 ```
 
 ## Development Roadmap
 
 - [x] Step 0 — Project skeleton, dark-theme window
-- [ ] Step 1 — First-run setup wizard (hardware detection, model selection)
-- [ ] Step 2 — AI provider abstraction (Ollama + cloud)
+- [x] Step 1 — Ollama AI provider + streaming chat UI
+- [ ] Step 2 — First-run setup wizard (hardware detection, model selection)
 - [ ] Step 3 — Permission system & tool registry
 - [ ] Step 4 — Voice I/O (Hinglish, wake word)
 - [ ] Step 5 — System tray & background mode
