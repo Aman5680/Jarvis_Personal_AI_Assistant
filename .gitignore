@@ -1,0 +1,35 @@
+# Virtual environment
+*.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Runtime data & logs (auto-created; never commit)
+jarvis/data/
+jarvis/logs/
+data/
+logs/
+
+# Secrets
+.env
+*.env
+
+# PyInstaller build artefacts
+dist/
+build/
+*.spec
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS artefacts
+Thumbs.db
+.DS_Store
+desktop.ini

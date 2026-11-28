@@ -1,0 +1,1 @@
+# core — orchestration layer (stub)
